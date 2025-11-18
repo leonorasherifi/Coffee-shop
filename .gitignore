@@ -1,0 +1,8 @@
+# Ignore node modules in all subfolders
+**/node_modules/
+
+# Optional: ignore log files
+*.log
+
+# Optional: ignore environment files
+.env
